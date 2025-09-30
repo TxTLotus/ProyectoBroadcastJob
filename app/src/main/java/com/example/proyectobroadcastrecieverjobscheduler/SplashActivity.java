@@ -17,14 +17,13 @@ public class SplashActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_splash);
 
-        // ⏳ Espera 2 segundos antes de abrir MainActivity
         new Handler().postDelayed(new Runnable() {
             @Override
             public void run() {
                 Intent intent = new Intent(SplashActivity.this, MainActivity.class);
                 startActivity(intent);
-                finish(); // Cierra el splash para que no vuelva atrás
+                finish();
             }
-        }, 2000); // 2000 ms = 2 segundos
+        }, 2000);
     }
 }

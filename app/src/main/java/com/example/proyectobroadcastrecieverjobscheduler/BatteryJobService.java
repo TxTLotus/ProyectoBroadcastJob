@@ -21,7 +21,7 @@ public class BatteryJobService extends JobService {
             @Override
             public void run() {
                 try {
-                    Thread.sleep(3000); // Simulación de "limpieza"
+                    Thread.sleep(3000);
                 } catch (InterruptedException e) {
                     Log.e("BatteryJobService", "Hilo interrumpido", e);
                 }
